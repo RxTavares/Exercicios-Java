@@ -1,10 +1,10 @@
-package Estrutura_Repetição;
+package Estrutura_Repeticao;
 
 import java.util.Scanner;
 import java.util.Locale;
 
 public class Ex_Combustivel {
-    static void main ( String args[]){
+    static void main ( ){
 
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
