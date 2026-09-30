@@ -1,7 +1,8 @@
 package Exercicios_Metodos;
 
 public class Metodos {
-    public static void main(String[] args) {
+    static void main(
+    ) {
 
         apresentar();
         apresentar("meu texto é esse");
@@ -27,21 +28,25 @@ public class Metodos {
     }
     // metodo sem retorno e sem parametro
     public static void apresentar() {
+
         System.out.println("Dados a serem apresentados");
     }
 
     //metodo sem retorno e com parametro
     public static void apresentar(String texto) {
+
         System.out.println(texto);
     }
 
     //metodo com retorno e sem parametro
-    public static String getapresentar() {
+    public static String getapresentar()
+    {
         return "Texto a ser retornado";
     }
 
     //metodo com retorno e com parametro
     public static String getapresentar(int codigo) {
+
         if (codigo == 1) {
             return "1";
         } else if (codigo == 2) {
